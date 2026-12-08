@@ -1,0 +1,2 @@
+kicad-python>=0.5.0
+pyserial>=3.5

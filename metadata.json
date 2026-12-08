@@ -1,0 +1,21 @@
+{
+    "$schema": "https://kicad.org",
+    "name": "Jumperless V5 Live Sync",
+    "description": "Automatically routes KiCad schematic changes to a Jumperless V5 breadboard on save.",
+    "description_full": "Watches the active KiCad schematic for changes, extracts netlists via kicad-cli, resolves JL_DIP/JL_PINS/JL_MAP fields and power rails, and updates Jumperless V5 over USB serial.",
+    "identifier": "com.github.jumperless.livesync",
+    "author": {
+        "name": "Your Name"
+    },
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://github.com"
+    },
+    "versions": [
+        {
+            "version": "1.0.0",
+            "status": "stable",
+            "kicad_version": "8.0"
+        }
+    ]
+}
