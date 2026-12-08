@@ -1,9 +1,3 @@
-Here is the updated README.md covering both the KiCad Action Plugin and the Standalone CLI, followed by a structured TODO list for your next development milestones.
-
-Updated README.md
-
-markdown
-
 # KiCad to Jumperless V5 Live Sync Bridge
 
 Turn **KiCad** into a live, schematic-driven router for the **[Jumperless V5](https://github.com)**.
