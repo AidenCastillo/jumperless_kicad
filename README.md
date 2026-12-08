@@ -108,5 +108,3 @@ Manually specify the Jumperless serial port if needed.
 - [ ] **Build PCM `.zip` Release Script (`build_pcm.py`):** Automate packaging `metadata.json`, `plugins/`, and `resources/` into a versioned `.zip` with SHA256 hashes for one-click installation via KiCad's **Plugin and Content Manager**.
 - [ ] **Save Slot Selection (`--slot 0..7`):** Allow mapping schematics to specific Jumperless V5 hardware slots so users can switch between multiple circuits using the physical click wheel.
 
-Which item from the TODO list would you like to tackle first? Tell me if you want to:
-Convert the extension to KiCad 10's IPC API so the button sits directly in the Schematic Editor toolbarBuild the JumperlessV5.kicad_sym symbol library with pre-tagged headers and DIP templatesAdd the interactive --guide mode for LED-assisted physical component placement
